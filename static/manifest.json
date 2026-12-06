@@ -1,0 +1,9 @@
+{
+  "name": "Cuánto Sale — Comparador Inteligente",
+  "short_name": "Cuánto Sale",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0f172a",
+  "theme_color": "#2563eb",
+  "description": "Encuentra el precio real más barato sumando envío y normalizando por kg, litro o unidad."
+}
